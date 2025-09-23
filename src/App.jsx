@@ -5,6 +5,7 @@ import AvailalePlayers from "./Componets/AvailalePlayers/AvailalePlayers";
 import SelectedPlayers from "./Componets/AvailalePlayers/SelectedPlayers/SelectedPlayers";
 import Navber from "./Componets/Navber/Navber";
 import Banner from "./Componets/Bannae/Banner";
+import Footer from "./Componets/Footer/Footer";
 
 const fetchPlayers = async () => {
   const res = await fetch("/Player.json");
@@ -73,8 +74,11 @@ function App() {
         </Suspense>
       ) : (
         <SelectedPlayers removePlyer={removePlyer} purchasedPlyer={purchasedPlyer} />
+        
       )}
+      
       <ToastContainer></ToastContainer>
+      <Footer></Footer>
     </>
   );
 }
